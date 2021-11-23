@@ -44,21 +44,33 @@ Indentify beat values by their name, type (note/rest), and duration, based on a 
 
 ### Rhythm Grids
 Map a rhythmic pattern onto a grid of subdivided beat values. This comes in three levels:
-1. Quarter Note Subdivision (main page) - smallest value is a quarter note.
-2. Eighth Note Subdivision - smallest value is an eighth note.
-3. Sixteenth Note Subdivision - smallest value is a sixteenth note.
+1. Quarter Note Subdivision (main page) - smallest value is a quarter note. <br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/rhythm_grids_quarters.png" alt="alt text" width="1000" height="200"><br>
+2. Eighth Note Subdivision - smallest value is an eighth note. <br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/rhythm_grids_eighths.png" alt="alt text" width="1000" height="200"><br>
+3. Sixteenth Note Subdivision - smallest value is a sixteenth note.<br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/rhythm_grids_sixteen.png" alt="alt text" width="1000" height="200"><br>
 
 ### Music-Math Mashup
-Combine mathematical problem solving (order of operations with some fractions) with knowledge of beat values. All values are according to quarter note-based time signatures.
+Combine mathematical problem solving (order of operations with some fractions) with knowledge of beat values. All values are according to quarter note-based time signatures. <br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/math_mashup.png" alt="alt text" width="700" height="200"><br>
 
 ### Rhythm Machine
 Transcribe a rhythmic pattern with uniform pitch.
+<br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/rhythm_machine.png" alt="alt text" width="700" height="200"><br>
+
 
 ### Tone Machine
 Transcribe a tonal pattern with uniform rhythm.
+<br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/tone_machine.png" alt="alt text" width="700" height="200"><br>
 
 ### Melody Machine
 Transcribe a short melody with changing pitch and rhythm.
+<br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/melody_machine.png" alt="alt text" width="700" height="450"><br>
 
 ### Harmony Machine
-Transcribe a two-part harmony with uniform rhythm.
+Transcribe a two-part harmony with uniform rhythm.<br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/harmony_machine.png" alt="alt text" width="700" height="300"><br>
