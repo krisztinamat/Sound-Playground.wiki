@@ -29,18 +29,22 @@ Activities feature different ways to submit answers. You might encounter:
 
 ## Activities
 
-### Little Ear Trainier
+### Little Ear Trainer
 Test your knowledge of intervals and pitch direction. This comes in three levels:
-1. Pitch Direction - determine whether a note goes up, down, or stays at the same pitch.
-2. Basic Intervals (main page) - determine the distance between pitches by step (numeric intervals, with solfege cues).
+1. Pitch Direction - determine whether a note goes up, down, or stays at the same pitch. <br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/lil_ear_trainer_direction.png" alt="alt text" width="500" height="150"><br> 
+2. Basic Intervals (main page) - determine the distance between pitches by step (numeric intervals, with solfege cues). <br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/lil_ear_trainer_intervals.png" alt="alt text" width="750" height="300"><br>
 3. Interval Harmony - determine distance between pitches played simultaneously (numeric intervals, with solfege cues).
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/lil_ear_trainer_harmony.png" alt="alt text" width="750" height="300"><br>
 
 ### Rhythm Randomizer
-Indentify beat values by their name, type (note/rest), and duration, based on a given time signature.
+Indentify beat values by their name, type (note/rest), and duration, based on a given time signature.<br>
+<img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/rhythm_randomizer.png" alt="alt text" width="750" height="300"><br>
 
 ### Rhythm Grids
 Map a rhythmic pattern onto a grid of subdivided beat values. This comes in three levels:
-1. Quarter Note Subdivision - smallest value is a quarter note.
+1. Quarter Note Subdivision (main page) - smallest value is a quarter note.
 2. Eighth Note Subdivision - smallest value is an eighth note.
 3. Sixteenth Note Subdivision - smallest value is a sixteenth note.
 
