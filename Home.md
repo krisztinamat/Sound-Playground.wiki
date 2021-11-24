@@ -7,7 +7,7 @@ Currently, the Sound Playground Elementary Edition is home to 8 distinct activit
 <img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/navigation.png" alt="alt text" width="725" height="300"> <br><br>
 
 ### Setting Up
-Each page has a button underneath its activty title which displays step-by-step instructions. By default, these are hidden. This is typically followed by a drop-down menu in which you can customize your desired exercise based on certain criteria.
+Each page has a button underneath its activity title which displays step-by-step instructions. By default, these are hidden. This is typically followed by a drop-down menu in which you can customize your desired exercise based on certain criteria.
 
 <img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/activity%20page.png" alt="alt text" width="725" height="300"> <br><br>
 
@@ -33,13 +33,13 @@ Activities feature different ways to submit answers. You might encounter:
 Test your knowledge of intervals and pitch direction. This comes in three levels:
 1. Pitch Direction - determine whether a note goes up, down, or stays at the same pitch. <br>
 <img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/lil_ear_trainer_direction.png" alt="alt text" width="500" height="150"><br> 
-2. Basic Intervals (main page) - determine the distance between pitches by step (numeric intervals, with solfege cues). <br>
+2. Basic Intervals (main page) - determine the distance between pitches played one at a time (numeric intervals, with solfege cues). <br>
 <img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/lil_ear_trainer_intervals.png" alt="alt text" width="750" height="300"><br>
-3. Interval Harmony - determine distance between pitches played simultaneously (numeric intervals, with solfege cues).
+3. Interval Harmony - determine the distance between pitches played simultaneously (numeric intervals, with solfege cues).
 <img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/lil_ear_trainer_harmony.png" alt="alt text" width="750" height="300"><br>
 
 ### Rhythm Randomizer
-Indentify beat values by their name, type (note/rest), and duration, based on a given time signature.<br>
+Identify beat values by their name, type (note/rest), and duration, based on a given time signature.<br>
 <img src="https://github.com/krisztinamat/Sound-Playground/blob/master/wiki_images/rhythm_randomizer.png" alt="alt text" width="750" height="300"><br>
 
 ### Rhythm Grids
